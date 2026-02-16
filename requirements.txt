@@ -1,0 +1,7 @@
+playwright==1.40.0
+imap-tools==1.5.0
+python-dotenv==1.0.0
+loguru==0.7.2
+fake-useragent==1.4.0
+chardet==5.2.0
+requests==2.31.0

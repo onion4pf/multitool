@@ -1,0 +1,790 @@
+2026-02-16 12:56:27.380 | INFO     | __main__:main:93 - ======================================================================
+2026-02-16 12:56:27.380 | INFO     | __main__:main:94 - 🚀 Kleinanzeigen Account Recovery Tool
+2026-02-16 12:56:27.380 | INFO     | __main__:main:95 - ======================================================================
+2026-02-16 12:56:27.380 | WARNING  | __main__:main:96 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 12:56:27.380 | INFO     | __main__:main:97 - ======================================================================
+2026-02-16 12:56:27.381 | INFO     | __main__:main:110 - 📊 Found 1 account(s) to process
+2026-02-16 12:56:27.381 | INFO     | __main__:main:115 - 
+🔄 Processing account 1/1
+2026-02-16 12:56:27.381 | INFO     | __main__:process_account:22 - ==================================================
+2026-02-16 12:56:27.381 | INFO     | __main__:process_account:23 - 🚀 Processing: d.gavrilovic@t-online.de
+2026-02-16 12:56:27.784 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: d.gavrilovic@t-online.de
+2026-02-16 12:56:28.105 | ERROR    | browser_automation:start:67 - ❌ Browser start failed: Executable doesn't exist at C:\Users\onion\AppData\Local\ms-playwright\chromium-1091\chrome-win\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-02-16 12:56:28.151 | INFO     | email_handler:disconnect:62 - Disconnected from IMAP
+2026-02-16 12:56:28.152 | INFO     | utils:log_result:79 - Result logged: BROWSER_START_FAILED - d.gavrilovic@t-online.de
+2026-02-16 12:56:28.152 | INFO     | __main__:main:120 - 
+======================================================================
+2026-02-16 12:56:28.152 | INFO     | __main__:main:121 - 📊 FINAL STATISTICS:
+2026-02-16 12:56:28.152 | INFO     | __main__:main:122 -    Total accounts: 1
+2026-02-16 12:56:28.152 | INFO     | __main__:main:123 -    ✅ Successful: 0
+2026-02-16 12:56:28.152 | INFO     | __main__:main:124 -    ❌ Failed: 1
+2026-02-16 12:56:28.152 | INFO     | __main__:main:125 - ======================================================================
+2026-02-16 12:58:48.610 | INFO     | __main__:main:93 - ======================================================================
+2026-02-16 12:58:48.610 | INFO     | __main__:main:94 - 🚀 Kleinanzeigen Account Recovery Tool
+2026-02-16 12:58:48.610 | INFO     | __main__:main:95 - ======================================================================
+2026-02-16 12:58:48.610 | WARNING  | __main__:main:96 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 12:58:48.610 | INFO     | __main__:main:97 - ======================================================================
+2026-02-16 12:58:48.611 | INFO     | __main__:main:110 - 📊 Found 1 account(s) to process
+2026-02-16 12:58:48.611 | INFO     | __main__:main:115 - 
+🔄 Processing account 1/1
+2026-02-16 12:58:48.611 | INFO     | __main__:process_account:22 - ==================================================
+2026-02-16 12:58:48.611 | INFO     | __main__:process_account:23 - 🚀 Processing: d.gavrilovic@t-online.de
+2026-02-16 12:58:49.011 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: d.gavrilovic@t-online.de
+2026-02-16 12:58:49.941 | INFO     | browser_automation:start:63 - ✅ Browser started successfully
+2026-02-16 12:58:49.941 | INFO     | browser_automation:request_password_reset:73 - 🔄 Requesting password reset for: d.gavrilovic@t-online.de
+2026-02-16 12:59:24.273 | ERROR    | browser_automation:request_password_reset:90 - ❌ Password reset request failed: Timeout 30000ms exceeded.
+2026-02-16 12:59:24.396 | INFO     | browser_automation:close:163 - Browser closed
+2026-02-16 12:59:24.443 | INFO     | email_handler:disconnect:62 - Disconnected from IMAP
+2026-02-16 12:59:24.444 | INFO     | utils:log_result:79 - Result logged: PASSWORD_RESET_REQUEST_FAILED - d.gavrilovic@t-online.de
+2026-02-16 12:59:24.444 | INFO     | __main__:main:120 - 
+======================================================================
+2026-02-16 12:59:24.444 | INFO     | __main__:main:121 - 📊 FINAL STATISTICS:
+2026-02-16 12:59:24.444 | INFO     | __main__:main:122 -    Total accounts: 1
+2026-02-16 12:59:24.444 | INFO     | __main__:main:123 -    ✅ Successful: 0
+2026-02-16 12:59:24.444 | INFO     | __main__:main:124 -    ❌ Failed: 1
+2026-02-16 12:59:24.444 | INFO     | __main__:main:125 - ======================================================================
+2026-02-16 13:03:52.033 | INFO     | __main__:main:93 - ======================================================================
+2026-02-16 13:03:52.033 | INFO     | __main__:main:94 - 🚀 Kleinanzeigen Account Recovery Tool
+2026-02-16 13:03:52.033 | INFO     | __main__:main:95 - ======================================================================
+2026-02-16 13:03:52.033 | WARNING  | __main__:main:96 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:03:52.033 | INFO     | __main__:main:97 - ======================================================================
+2026-02-16 13:03:52.033 | INFO     | __main__:main:110 - 📊 Found 1 account(s) to process
+2026-02-16 13:03:52.033 | INFO     | __main__:main:115 - 
+🔄 Processing account 1/1
+2026-02-16 13:03:52.033 | INFO     | __main__:process_account:22 - ==================================================
+2026-02-16 13:03:52.033 | INFO     | __main__:process_account:23 - 🚀 Processing: d.gavrilovic@t-online.de
+2026-02-16 13:03:52.420 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: d.gavrilovic@t-online.de
+2026-02-16 13:03:53.021 | INFO     | browser_automation:start:63 - ✅ Browser started successfully
+2026-02-16 13:03:53.021 | INFO     | browser_automation:request_password_reset:144 - 🔄 Requesting password reset for: d.gavrilovic@t-online.de
+2026-02-16 13:03:56.387 | INFO     | browser_automation:handle_cookie_consent:73 - 🍪 Checking for cookie consent banner...
+2026-02-16 13:03:56.452 | SUCCESS  | browser_automation:handle_cookie_consent:125 - ✅ Cookie consent accepted: button[id*="accept"]
+2026-02-16 13:07:31.665 | INFO     | __main__:main:93 - ======================================================================
+2026-02-16 13:07:31.665 | INFO     | __main__:main:94 - 🚀 Kleinanzeigen Account Recovery Tool
+2026-02-16 13:07:31.665 | INFO     | __main__:main:95 - ======================================================================
+2026-02-16 13:07:31.665 | WARNING  | __main__:main:96 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:07:31.665 | INFO     | __main__:main:97 - ======================================================================
+2026-02-16 13:07:34.187 | INFO     | __main__:main:93 - ======================================================================
+2026-02-16 13:07:34.187 | INFO     | __main__:main:94 - 🚀 Kleinanzeigen Account Recovery Tool
+2026-02-16 13:07:34.187 | INFO     | __main__:main:95 - ======================================================================
+2026-02-16 13:07:34.187 | WARNING  | __main__:main:96 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:07:34.188 | INFO     | __main__:main:97 - ======================================================================
+2026-02-16 13:07:56.514 | INFO     | __main__:main:93 - ======================================================================
+2026-02-16 13:07:56.514 | INFO     | __main__:main:94 - 🚀 Kleinanzeigen Account Recovery Tool
+2026-02-16 13:07:56.514 | INFO     | __main__:main:95 - ======================================================================
+2026-02-16 13:07:56.514 | WARNING  | __main__:main:96 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:07:56.514 | INFO     | __main__:main:97 - ======================================================================
+2026-02-16 13:09:53.133 | INFO     | __main__:main:202 - ======================================================================
+2026-02-16 13:09:53.133 | INFO     | __main__:main:203 - 🚀 Kleinanzeigen Account Recovery Tool v2.0
+2026-02-16 13:09:53.133 | INFO     | __main__:main:204 - ======================================================================
+2026-02-16 13:09:53.133 | WARNING  | __main__:main:205 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:09:53.133 | INFO     | __main__:main:206 - ======================================================================
+2026-02-16 13:09:53.133 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:09:53.142 | INFO     | __main__:read_accounts_file:72 - ✅ Successfully loaded 1 account(s)
+2026-02-16 13:09:53.142 | INFO     | __main__:main:231 - 📊 Found 1 account(s) to process
+2026-02-16 13:09:53.142 | WARNING  | __main__:main:235 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:10:02.671 | INFO     | __main__:main:250 - 
+======================================================================
+2026-02-16 13:10:02.672 | INFO     | __main__:main:251 - 🔄 Processing account 1/1
+2026-02-16 13:10:02.672 | INFO     | __main__:main:252 - ======================================================================
+2026-02-16 13:10:02.672 | INFO     | __main__:process_account:94 - ==================================================
+2026-02-16 13:10:02.672 | INFO     | __main__:process_account:95 - 🚀 Processing: your-email@t-online.de
+2026-02-16 13:10:03.040 | ERROR    | email_handler:connect:21 - ❌ IMAP connection failed: Response status "OK" expected, but "NO" received. Data: [b'Invalid login']
+2026-02-16 13:10:03.041 | INFO     | utils:log_result:79 - Result logged: IMAP_CONNECTION_FAILED - your-email@t-online.de
+2026-02-16 13:10:03.041 | INFO     | __main__:main:266 - 
+======================================================================
+2026-02-16 13:10:03.041 | INFO     | __main__:main:267 - 📊 FINAL STATISTICS:
+2026-02-16 13:10:03.041 | INFO     | __main__:main:268 - ======================================================================
+2026-02-16 13:10:03.041 | INFO     | __main__:main:269 -    Total accounts: 1
+2026-02-16 13:10:03.041 | INFO     | __main__:main:270 -    ✅ Successful: 0
+2026-02-16 13:10:03.041 | INFO     | __main__:main:271 -    ❌ Failed: 1
+2026-02-16 13:10:03.041 | INFO     | __main__:main:274 - 
+❌ Failed accounts:
+2026-02-16 13:10:03.041 | INFO     | __main__:main:276 -    - your-email@t-online.de
+2026-02-16 13:10:03.041 | INFO     | __main__:main:278 - ======================================================================
+2026-02-16 13:10:03.042 | INFO     | __main__:main:279 - 📁 Results saved in: C:\Users\onion\PycharmProjects\MultiKleinan\results
+2026-02-16 13:10:03.042 | INFO     | __main__:main:280 - 🍪 Cookies saved in: C:\Users\onion\PycharmProjects\MultiKleinan\results\cookies
+2026-02-16 13:10:03.042 | INFO     | __main__:main:281 - ======================================================================
+2026-02-16 13:10:30.231 | INFO     | __main__:main:202 - ======================================================================
+2026-02-16 13:10:30.231 | INFO     | __main__:main:203 - 🚀 Kleinanzeigen Account Recovery Tool v2.0
+2026-02-16 13:10:30.231 | INFO     | __main__:main:204 - ======================================================================
+2026-02-16 13:10:30.231 | WARNING  | __main__:main:205 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:10:30.231 | INFO     | __main__:main:206 - ======================================================================
+2026-02-16 13:10:30.231 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:10:30.232 | INFO     | __main__:read_accounts_file:72 - ✅ Successfully loaded 1 account(s)
+2026-02-16 13:10:30.232 | INFO     | __main__:main:231 - 📊 Found 1 account(s) to process
+2026-02-16 13:10:30.232 | WARNING  | __main__:main:235 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:10:35.205 | INFO     | __main__:main:250 - 
+======================================================================
+2026-02-16 13:10:35.206 | INFO     | __main__:main:251 - 🔄 Processing account 1/1
+2026-02-16 13:10:35.206 | INFO     | __main__:main:252 - ======================================================================
+2026-02-16 13:10:35.206 | INFO     | __main__:process_account:94 - ==================================================
+2026-02-16 13:10:35.206 | INFO     | __main__:process_account:95 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:10:35.608 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 13:10:36.222 | INFO     | browser_automation:start:68 - ✅ Browser started successfully
+2026-02-16 13:10:36.222 | INFO     | browser_automation:request_password_reset:198 - 🔄 Requesting password reset for: tomate-moos@t-online.de
+2026-02-16 13:10:39.368 | INFO     | browser_automation:handle_cookie_consent:78 - 🍪 Checking for cookie consent banner...
+2026-02-16 13:10:39.433 | SUCCESS  | browser_automation:handle_cookie_consent:117 - ✅ Cookie consent accepted: button[id*="accept"]
+2026-02-16 13:10:41.442 | INFO     | browser_automation:save_consent_cookies:173 - ✅ Consent cookies saved for future use
+2026-02-16 13:11:15.896 | SUCCESS  | browser_automation:request_password_reset:246 - ✅ Password reset requested
+2026-02-16 13:11:15.896 | INFO     | email_handler:wait_for_reset_email:26 - ⏳ Waiting for password reset email...
+2026-02-16 13:11:55.266 | WARNING  | __main__:<module>:287 - 
+⚠️  Program interrupted by user
+2026-02-16 13:25:12.277 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:25:12.278 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:25:12.278 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:25:12.278 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:25:12.278 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:25:12.278 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:25:12.278 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:25:12.278 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:25:22.295 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 87.123.240.193:10896:e3aG4SdBjzaKopml:e3aG4SdBjzaKopml
+2026-02-16 13:25:22.295 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:25:22.296 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:25:22.297 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:25:22.297 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:25:34.871 | INFO     | __main__:main:288 - 
+Operation cancelled
+2026-02-16 13:27:01.395 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:27:01.395 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:27:01.395 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:27:01.395 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:27:01.395 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:27:01.395 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:27:01.395 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:27:01.395 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:27:11.410 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 87.123.240.193:10896:e3aG4SdBjzaKopml:e3aG4SdBjzaKopml
+2026-02-16 13:27:11.413 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:27:11.416 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:27:11.417 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:27:11.417 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:27:18.993 | INFO     | __main__:main:296 - 
+======================================================================
+2026-02-16 13:27:18.993 | INFO     | __main__:main:297 - 🔄 Processing account 1/1
+2026-02-16 13:27:18.993 | INFO     | __main__:main:298 - ======================================================================
+2026-02-16 13:27:18.994 | INFO     | __main__:process_account:89 - ==================================================
+2026-02-16 13:27:18.994 | INFO     | __main__:process_account:90 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:27:29.007 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 87.123.240.193:10896:e3aG4SdBjzaKopml:e3aG4SdBjzaKopml
+2026-02-16 13:27:29.008 | ERROR    | proxy_manager:get_next_proxy:182 - ❌ All proxies failed or unavailable
+2026-02-16 13:27:29.009 | ERROR    | __main__:process_account:102 - ❌ No working proxy available
+2026-02-16 13:27:29.012 | INFO     | utils:log_result:79 - Result logged: NO_PROXY_AVAILABLE - tomate-moos@t-online.de
+2026-02-16 13:27:29.013 | INFO     | __main__:main:311 - 
+======================================================================
+2026-02-16 13:27:29.013 | INFO     | __main__:main:312 - 📊 FINAL STATISTICS:
+2026-02-16 13:27:29.013 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 13:27:29.013 | INFO     | __main__:main:314 -    Total accounts: 1
+2026-02-16 13:27:29.013 | INFO     | __main__:main:315 -    ✅ Successful: 0
+2026-02-16 13:27:29.013 | INFO     | __main__:main:316 -    ❌ Failed: 1
+2026-02-16 13:27:29.014 | INFO     | __main__:main:319 - 
+❌ Failed accounts:
+2026-02-16 13:27:29.014 | INFO     | __main__:main:321 -    - tomate-moos@t-online.de
+2026-02-16 13:27:29.014 | INFO     | __main__:main:324 - 
+🌐 Proxy statistics:
+2026-02-16 13:27:29.014 | INFO     | __main__:main:325 -    Total proxies: 1
+2026-02-16 13:27:29.014 | INFO     | __main__:main:326 -    Failed proxies: 1
+2026-02-16 13:27:29.014 | INFO     | __main__:main:328 - ======================================================================
+2026-02-16 13:27:29.014 | INFO     | __main__:main:329 - 📁 Results: C:\Users\onion\PycharmProjects\MultiKleinan\results
+2026-02-16 13:27:29.014 | INFO     | __main__:main:330 - 🍪 Cookies: C:\Users\onion\PycharmProjects\MultiKleinan\results\cookies
+2026-02-16 13:27:29.015 | INFO     | __main__:main:331 - ======================================================================
+2026-02-16 13:29:59.264 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:29:59.264 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:29:59.264 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:29:59.264 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:29:59.264 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:29:59.264 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:29:59.264 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy 'luxsocks:luxsocks@213.199.56.46:31555': too many values to unpack (expected 2)
+2026-02-16 13:29:59.265 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 0 proxy/proxies
+2026-02-16 13:29:59.265 | ERROR    | __main__:main:239 - ❌ Failed to load proxies. Please add proxies to proxies.txt
+2026-02-16 13:29:59.265 | INFO     | __main__:main:240 - 📝 Example formats:
+2026-02-16 13:29:59.265 | INFO     | __main__:main:241 -    - host:port
+2026-02-16 13:29:59.265 | INFO     | __main__:main:242 -    - http://host:port
+2026-02-16 13:29:59.265 | INFO     | __main__:main:243 -    - host:port:username:password
+2026-02-16 13:29:59.265 | INFO     | __main__:main:244 -    - http://username:password@host:port
+2026-02-16 13:30:25.721 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:30:25.721 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:30:25.721 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:30:25.721 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:30:25.721 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:30:25.721 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:30:25.721 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:30:25.721 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:30:25.834 | ERROR    | proxy_manager:check_proxy:150 - ❌ Proxy check failed: 213.199.56.46:31555:luxsocks:luxsocks - ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-16 13:30:25.834 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:30:25.835 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:30:25.835 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:30:25.835 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:30:56.414 | INFO     | __main__:main:296 - 
+======================================================================
+2026-02-16 13:30:56.415 | INFO     | __main__:main:297 - 🔄 Processing account 1/1
+2026-02-16 13:30:56.415 | INFO     | __main__:main:298 - ======================================================================
+2026-02-16 13:30:56.415 | INFO     | __main__:process_account:89 - ==================================================
+2026-02-16 13:30:56.416 | INFO     | __main__:process_account:90 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:30:56.522 | ERROR    | proxy_manager:check_proxy:150 - ❌ Proxy check failed: 213.199.56.46:31555:luxsocks:luxsocks - ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-16 13:30:56.522 | ERROR    | proxy_manager:get_next_proxy:182 - ❌ All proxies failed or unavailable
+2026-02-16 13:30:56.522 | ERROR    | __main__:process_account:102 - ❌ No working proxy available
+2026-02-16 13:30:56.522 | INFO     | utils:log_result:79 - Result logged: NO_PROXY_AVAILABLE - tomate-moos@t-online.de
+2026-02-16 13:30:56.522 | INFO     | __main__:main:311 - 
+======================================================================
+2026-02-16 13:30:56.523 | INFO     | __main__:main:312 - 📊 FINAL STATISTICS:
+2026-02-16 13:30:56.523 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 13:30:56.523 | INFO     | __main__:main:314 -    Total accounts: 1
+2026-02-16 13:30:56.523 | INFO     | __main__:main:315 -    ✅ Successful: 0
+2026-02-16 13:30:56.523 | INFO     | __main__:main:316 -    ❌ Failed: 1
+2026-02-16 13:30:56.523 | INFO     | __main__:main:319 - 
+❌ Failed accounts:
+2026-02-16 13:30:56.523 | INFO     | __main__:main:321 -    - tomate-moos@t-online.de
+2026-02-16 13:30:56.523 | INFO     | __main__:main:324 - 
+🌐 Proxy statistics:
+2026-02-16 13:30:56.523 | INFO     | __main__:main:325 -    Total proxies: 1
+2026-02-16 13:30:56.523 | INFO     | __main__:main:326 -    Failed proxies: 1
+2026-02-16 13:30:56.523 | INFO     | __main__:main:328 - ======================================================================
+2026-02-16 13:30:56.523 | INFO     | __main__:main:329 - 📁 Results: C:\Users\onion\PycharmProjects\MultiKleinan\results
+2026-02-16 13:30:56.524 | INFO     | __main__:main:330 - 🍪 Cookies: C:\Users\onion\PycharmProjects\MultiKleinan\results\cookies
+2026-02-16 13:30:56.524 | INFO     | __main__:main:331 - ======================================================================
+2026-02-16 13:32:43.518 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:32:43.518 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:32:43.519 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:32:43.519 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:32:43.519 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:32:43.519 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:32:43.519 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:32:43.519 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:32:54.748 | ERROR    | proxy_manager:check_proxy:150 - ❌ Proxy check failed: 188.245.227.20:44210:236843:236843 - HTTPSConnectionPool(host='www.kleinanzeigen.de', port=443): Read timed out.
+2026-02-16 13:32:54.748 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:32:54.750 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:32:54.750 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:32:54.750 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:33:12.940 | INFO     | __main__:main:288 - 
+Operation cancelled
+2026-02-16 13:33:14.041 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:33:14.041 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:33:14.042 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:33:14.042 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:33:14.042 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:33:14.042 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '170.168.240.14:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '77.95.172.248:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '45.148.124.230:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '45.140.206.23:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '194.99.26.145:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '45.140.206.136:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | WARNING  | proxy_manager:_parse_proxy:108 - ⚠️ Failed to parse proxy '45.132.184.250:8080@DETLKQXI6:ohikpcea': too many values to unpack (expected 2)
+2026-02-16 13:33:14.042 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 0 proxy/proxies
+2026-02-16 13:33:14.042 | ERROR    | __main__:main:239 - ❌ Failed to load proxies. Please add proxies to proxies.txt
+2026-02-16 13:33:14.042 | INFO     | __main__:main:240 - 📝 Example formats:
+2026-02-16 13:33:14.043 | INFO     | __main__:main:241 -    - host:port
+2026-02-16 13:33:14.043 | INFO     | __main__:main:242 -    - http://host:port
+2026-02-16 13:33:14.043 | INFO     | __main__:main:243 -    - host:port:username:password
+2026-02-16 13:33:14.043 | INFO     | __main__:main:244 -    - http://username:password@host:port
+2026-02-16 13:33:44.986 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:33:44.986 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:33:44.986 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:33:44.986 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:33:44.987 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:33:44.987 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:33:44.987 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 3 proxy/proxies
+2026-02-16 13:33:44.987 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:33:54.997 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:34:05.008 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:34:15.022 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 45.148.124.230:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:34:15.024 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:34:15.026 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:34:15.027 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:34:15.027 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:34:33.131 | INFO     | __main__:main:288 - 
+Operation cancelled
+2026-02-16 13:34:34.036 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:34:34.036 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:34:34.036 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:34:34.036 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:34:34.036 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:34:34.036 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:34:34.036 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 3 proxy/proxies
+2026-02-16 13:34:34.036 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:34:44.047 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 170.168.240.14:8080:@DETLKQXI6:ohikpcea
+2026-02-16 13:34:54.054 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 77.95.172.248:8080:@DETLKQXI6:ohikpcea
+2026-02-16 13:35:04.056 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 45.148.124.230:8080:@DETLKQXI6:ohikpcea
+2026-02-16 13:35:04.056 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:35:04.058 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:35:04.058 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:35:04.058 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:41:14.787 | INFO     | __main__:main:288 - 
+Operation cancelled
+2026-02-16 13:41:16.545 | INFO     | __main__:main:226 - ======================================================================
+2026-02-16 13:41:16.545 | INFO     | __main__:main:227 - 🚀 Kleinanzeigen Account Recovery Tool v2.1 (with Proxy)
+2026-02-16 13:41:16.546 | INFO     | __main__:main:228 - ======================================================================
+2026-02-16 13:41:16.546 | WARNING  | __main__:main:229 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:41:16.546 | INFO     | __main__:main:230 - ======================================================================
+2026-02-16 13:41:16.546 | INFO     | __main__:main:235 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:41:16.546 | INFO     | proxy_manager:load_proxies:38 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:41:16.546 | INFO     | __main__:main:249 - 🔍 Checking all proxies...
+2026-02-16 13:41:26.557 | ERROR    | proxy_manager:check_proxy:144 - ❌ Proxy connection failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:41:26.559 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:41:26.563 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:41:26.563 | INFO     | __main__:main:277 - 📊 Found 1 account(s) to process
+2026-02-16 13:41:26.564 | WARNING  | __main__:main:281 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:44:06.185 | INFO     | __main__:main:288 - 
+Operation cancelled
+2026-02-16 13:44:08.758 | INFO     | __main__:main:280 - ======================================================================
+2026-02-16 13:44:08.758 | INFO     | __main__:main:281 - 🚀 Kleinanzeigen Account Recovery Tool v2.2
+2026-02-16 13:44:08.758 | INFO     | __main__:main:282 - ======================================================================
+2026-02-16 13:44:08.759 | WARNING  | __main__:main:283 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:44:08.759 | INFO     | __main__:main:284 - ======================================================================
+2026-02-16 13:44:08.759 | INFO     | __main__:main:289 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:44:08.759 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:44:08.759 | INFO     | __main__:main:301 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 13:44:08.759 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:44:08.760 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:44:08.760 | INFO     | __main__:main:325 - 📊 Found 1 account(s) to process
+2026-02-16 13:44:08.760 | WARNING  | __main__:main:328 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:44:19.788 | INFO     | __main__:main:342 - 
+======================================================================
+2026-02-16 13:44:19.788 | INFO     | __main__:main:343 - 🔄 Processing account 1/1
+2026-02-16 13:44:19.788 | INFO     | __main__:main:344 - ======================================================================
+2026-02-16 13:44:19.788 | INFO     | __main__:process_account:89 - ==================================================
+2026-02-16 13:44:19.788 | INFO     | __main__:process_account:90 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:44:19.788 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 1/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:20.194 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 13:44:20.479 | INFO     | browser_automation:start:34 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:20.702 | ERROR    | browser_automation:start:113 - ❌ Browser start failed: Browser needs to be launched with the global proxy. If all contexts override the proxy, global proxy will be never used and can be any string, for example "launch({ proxy: { server: 'http://per-context' } })"
+2026-02-16 13:44:20.702 | WARNING  | __main__:process_account:131 - ⚠️ Browser start failed with proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:20.702 | WARNING  | proxy_manager:mark_proxy_failed:221 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:20.811 | INFO     | browser_automation:close:476 - Browser closed
+2026-02-16 13:44:20.811 | INFO     | __main__:process_account:143 - 🔄 Retrying with another proxy...
+2026-02-16 13:44:20.811 | WARNING  | proxy_manager:get_next_proxy:188 - ⚠️ All proxies marked as failed, resetting and trying again...
+2026-02-16 13:44:20.811 | INFO     | proxy_manager:reset_failed_proxies:232 - 🔄 Failed proxies list reset
+2026-02-16 13:44:20.811 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 2/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.065 | INFO     | browser_automation:start:34 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.284 | ERROR    | browser_automation:start:113 - ❌ Browser start failed: Browser needs to be launched with the global proxy. If all contexts override the proxy, global proxy will be never used and can be any string, for example "launch({ proxy: { server: 'http://per-context' } })"
+2026-02-16 13:44:21.284 | WARNING  | __main__:process_account:131 - ⚠️ Browser start failed with proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.284 | WARNING  | proxy_manager:mark_proxy_failed:221 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.399 | INFO     | browser_automation:close:476 - Browser closed
+2026-02-16 13:44:21.399 | INFO     | __main__:process_account:143 - 🔄 Retrying with another proxy...
+2026-02-16 13:44:21.399 | WARNING  | proxy_manager:get_next_proxy:188 - ⚠️ All proxies marked as failed, resetting and trying again...
+2026-02-16 13:44:21.399 | INFO     | proxy_manager:reset_failed_proxies:232 - 🔄 Failed proxies list reset
+2026-02-16 13:44:21.399 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 3/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.659 | INFO     | browser_automation:start:34 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.875 | ERROR    | browser_automation:start:113 - ❌ Browser start failed: Browser needs to be launched with the global proxy. If all contexts override the proxy, global proxy will be never used and can be any string, for example "launch({ proxy: { server: 'http://per-context' } })"
+2026-02-16 13:44:21.876 | WARNING  | __main__:process_account:131 - ⚠️ Browser start failed with proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.876 | WARNING  | proxy_manager:mark_proxy_failed:221 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:44:21.990 | INFO     | browser_automation:close:476 - Browser closed
+2026-02-16 13:44:22.038 | INFO     | email_handler:disconnect:62 - Disconnected from IMAP
+2026-02-16 13:44:22.038 | INFO     | utils:log_result:79 - Result logged: BROWSER_START_FAILED - tomate-moos@t-online.de
+2026-02-16 13:44:22.038 | INFO     | __main__:main:356 - 
+======================================================================
+2026-02-16 13:44:22.039 | INFO     | __main__:main:357 - 📊 FINAL STATISTICS:
+2026-02-16 13:44:22.039 | INFO     | __main__:main:358 - ======================================================================
+2026-02-16 13:44:22.039 | INFO     | __main__:main:359 -    Total accounts: 1
+2026-02-16 13:44:22.039 | INFO     | __main__:main:360 -    ✅ Successful: 0
+2026-02-16 13:44:22.039 | INFO     | __main__:main:361 -    ❌ Failed: 1
+2026-02-16 13:44:22.039 | INFO     | __main__:main:364 - 
+❌ Failed accounts:
+2026-02-16 13:44:22.039 | INFO     | __main__:main:366 -    - tomate-moos@t-online.de
+2026-02-16 13:44:22.039 | INFO     | __main__:main:370 - 
+🌐 Proxy statistics:
+2026-02-16 13:44:22.039 | INFO     | __main__:main:371 -    Total proxies: 1
+2026-02-16 13:44:22.039 | INFO     | __main__:main:372 -    Working proxies: 0
+2026-02-16 13:44:22.039 | INFO     | __main__:main:373 -    Failed proxies: 1
+2026-02-16 13:44:22.039 | INFO     | __main__:main:376 - 
+📊 Proxy usage:
+2026-02-16 13:44:22.039 | INFO     | __main__:main:378 -    170.168.240.14:8080:DETLKQXI6:ohikpcea: 3 time(s)
+2026-02-16 13:44:22.039 | INFO     | __main__:main:380 - ======================================================================
+2026-02-16 13:44:22.039 | INFO     | __main__:main:381 - 📁 Results: C:\Users\onion\PycharmProjects\MultiKleinan\results
+2026-02-16 13:44:22.039 | INFO     | __main__:main:382 - 🍪 Cookies: C:\Users\onion\PycharmProjects\MultiKleinan\results\cookies
+2026-02-16 13:44:22.039 | INFO     | __main__:main:383 - ======================================================================
+2026-02-16 13:46:32.319 | INFO     | __main__:main:280 - ======================================================================
+2026-02-16 13:46:32.319 | INFO     | __main__:main:281 - 🚀 Kleinanzeigen Account Recovery Tool v2.2
+2026-02-16 13:46:32.319 | INFO     | __main__:main:282 - ======================================================================
+2026-02-16 13:46:32.320 | WARNING  | __main__:main:283 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:46:32.320 | INFO     | __main__:main:284 - ======================================================================
+2026-02-16 13:46:32.320 | INFO     | __main__:main:289 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:46:32.320 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:46:32.320 | INFO     | __main__:main:301 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 13:46:32.320 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:46:32.321 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:46:32.321 | INFO     | __main__:main:325 - 📊 Found 1 account(s) to process
+2026-02-16 13:46:32.321 | WARNING  | __main__:main:328 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:46:37.264 | INFO     | __main__:main:342 - 
+======================================================================
+2026-02-16 13:46:37.264 | INFO     | __main__:main:343 - 🔄 Processing account 1/1
+2026-02-16 13:46:37.264 | INFO     | __main__:main:344 - ======================================================================
+2026-02-16 13:46:37.264 | INFO     | __main__:process_account:89 - ==================================================
+2026-02-16 13:46:37.265 | INFO     | __main__:process_account:90 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:46:37.265 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 1/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:46:37.655 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 13:46:37.928 | INFO     | browser_automation:start:44 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:46:38.261 | INFO     | browser_automation:load_consent_cookies:249 - ✅ Consent cookies loaded
+2026-02-16 13:46:38.262 | INFO     | browser_automation:_check_proxy_ip:132 - 🔍 Checking proxy IP address...
+2026-02-16 13:46:46.275 | WARNING  | browser_automation:_check_proxy_ip:148 - ⚠️ Could not verify proxy IP: net::ERR_TIMED_OUT at https://api.ipify.org/?format=json
+2026-02-16 13:46:46.275 | INFO     | browser_automation:start:122 - ✅ Browser started successfully
+2026-02-16 13:46:46.276 | INFO     | browser_automation:request_password_reset:260 - 🔄 Requesting password reset for: tomate-moos@t-online.de
+2026-02-16 13:46:54.286 | ERROR    | browser_automation:request_password_reset:310 - ❌ Password reset request failed: net::ERR_TIMED_OUT at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 13:46:54.464 | INFO     | browser_automation:request_password_reset:313 - 📸 Screenshot saved: error_password_reset_request.png
+2026-02-16 13:46:54.465 | WARNING  | __main__:process_account:153 - ⚠️ Password reset request failed with proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:46:54.572 | INFO     | browser_automation:close:527 - Browser closed
+2026-02-16 13:46:54.572 | WARNING  | proxy_manager:mark_proxy_failed:221 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:46:54.572 | INFO     | __main__:process_account:161 - 🔄 Retrying with another proxy...
+2026-02-16 13:46:54.572 | WARNING  | proxy_manager:get_next_proxy:188 - ⚠️ All proxies marked as failed, resetting and trying again...
+2026-02-16 13:46:54.572 | INFO     | proxy_manager:reset_failed_proxies:232 - 🔄 Failed proxies list reset
+2026-02-16 13:46:54.572 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 2/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:46:54.838 | INFO     | browser_automation:start:44 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:46:55.176 | INFO     | browser_automation:load_consent_cookies:249 - ✅ Consent cookies loaded
+2026-02-16 13:46:55.176 | INFO     | browser_automation:_check_proxy_ip:132 - 🔍 Checking proxy IP address...
+2026-02-16 13:47:03.199 | WARNING  | browser_automation:_check_proxy_ip:148 - ⚠️ Could not verify proxy IP: net::ERR_TIMED_OUT at https://api.ipify.org/?format=json
+2026-02-16 13:47:03.199 | INFO     | browser_automation:start:122 - ✅ Browser started successfully
+2026-02-16 13:47:03.200 | INFO     | browser_automation:request_password_reset:260 - 🔄 Requesting password reset for: tomate-moos@t-online.de
+2026-02-16 13:47:04.817 | ERROR    | browser_automation:request_password_reset:310 - ❌ Password reset request failed: net::ERR_ABORTED; maybe frame was detached?
+2026-02-16 13:47:04.821 | WARNING  | __main__:process_account:153 - ⚠️ Password reset request failed with proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:47:04.919 | INFO     | browser_automation:close:527 - Browser closed
+2026-02-16 13:47:04.919 | WARNING  | proxy_manager:mark_proxy_failed:221 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:47:04.919 | INFO     | __main__:process_account:161 - 🔄 Retrying with another proxy...
+2026-02-16 13:47:04.919 | WARNING  | proxy_manager:get_next_proxy:188 - ⚠️ All proxies marked as failed, resetting and trying again...
+2026-02-16 13:47:04.919 | INFO     | proxy_manager:reset_failed_proxies:232 - 🔄 Failed proxies list reset
+2026-02-16 13:47:04.919 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 3/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:47:05.182 | INFO     | browser_automation:start:44 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:47:05.537 | INFO     | browser_automation:load_consent_cookies:249 - ✅ Consent cookies loaded
+2026-02-16 13:47:05.537 | INFO     | browser_automation:_check_proxy_ip:132 - 🔍 Checking proxy IP address...
+2026-02-16 13:47:06.518 | WARNING  | __main__:<module>:389 - 
+⚠️  Program interrupted
+2026-02-16 13:49:59.340 | INFO     | __main__:main:280 - ======================================================================
+2026-02-16 13:49:59.340 | INFO     | __main__:main:281 - 🚀 Kleinanzeigen Account Recovery Tool v2.2
+2026-02-16 13:49:59.340 | INFO     | __main__:main:282 - ======================================================================
+2026-02-16 13:49:59.340 | WARNING  | __main__:main:283 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:49:59.341 | INFO     | __main__:main:284 - ======================================================================
+2026-02-16 13:49:59.341 | INFO     | __main__:main:289 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:49:59.341 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:49:59.341 | INFO     | __main__:main:301 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 13:49:59.341 | INFO     | __main__:detect_file_encoding:29 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:49:59.342 | INFO     | __main__:read_accounts_file:67 - ✅ Loaded 1 account(s)
+2026-02-16 13:49:59.342 | INFO     | __main__:main:325 - 📊 Found 1 account(s) to process
+2026-02-16 13:49:59.342 | WARNING  | __main__:main:328 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:50:06.605 | INFO     | __main__:main:342 - 
+======================================================================
+2026-02-16 13:50:06.605 | INFO     | __main__:main:343 - 🔄 Processing account 1/1
+2026-02-16 13:50:06.606 | INFO     | __main__:main:344 - ======================================================================
+2026-02-16 13:50:06.606 | INFO     | __main__:process_account:89 - ==================================================
+2026-02-16 13:50:06.606 | INFO     | __main__:process_account:90 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:50:06.606 | INFO     | __main__:process_account:114 - 🌐 Using proxy (attempt 1/3): 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:50:06.995 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 13:50:07.266 | INFO     | browser_automation:start:50 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:50:07.612 | INFO     | browser_automation:load_consent_cookies:224 - ✅ Cookies loaded
+2026-02-16 13:50:07.613 | INFO     | browser_automation:_check_proxy_ip:144 - 🔍 Checking proxy IP...
+2026-02-16 13:50:15.634 | WARNING  | browser_automation:_check_proxy_ip:161 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_TIMED_OUT at http://httpbin.org/ip
+2026-02-16 13:50:15.635 | SUCCESS  | browser_automation:start:133 - ✅ Browser started successfully
+2026-02-16 13:50:15.635 | INFO     | browser_automation:request_password_reset:237 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 13:50:23.650 | WARNING  | browser_automation:request_password_reset:311 - ⚠️ Playwright error on attempt 1: net::ERR_TIMED_OUT at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 13:50:23.650 | INFO     | browser_automation:request_password_reset:313 - 🔄 Retrying...
+2026-02-16 13:50:28.652 | INFO     | browser_automation:request_password_reset:237 - 🔄 Requesting password reset (attempt 2/3): tomate-moos@t-online.de
+2026-02-16 13:50:36.670 | WARNING  | browser_automation:request_password_reset:311 - ⚠️ Playwright error on attempt 2: net::ERR_TIMED_OUT at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 13:50:36.671 | INFO     | browser_automation:request_password_reset:313 - 🔄 Retrying...
+2026-02-16 13:50:41.358 | WARNING  | __main__:<module>:389 - 
+⚠️  Program interrupted
+2026-02-16 13:59:31.844 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 13:59:31.845 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 13:59:31.845 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 13:59:31.845 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 13:59:31.845 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 13:59:31.845 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 13:59:31.845 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 1 proxy/proxies
+2026-02-16 13:59:31.845 | INFO     | __main__:main:327 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 13:59:31.845 | INFO     | __main__:detect_file_encoding:30 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 13:59:31.846 | INFO     | __main__:read_accounts_file:68 - ✅ Loaded 1 account(s)
+2026-02-16 13:59:31.846 | INFO     | __main__:main:351 - 📊 Found 1 account(s) to process
+2026-02-16 13:59:31.846 | WARNING  | __main__:main:354 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 13:59:36.026 | INFO     | __main__:main:368 - 
+======================================================================
+2026-02-16 13:59:36.026 | INFO     | __main__:main:369 - 🔄 Processing account 1/1
+2026-02-16 13:59:36.026 | INFO     | __main__:main:370 - ======================================================================
+2026-02-16 13:59:36.026 | INFO     | __main__:process_account:90 - ==================================================
+2026-02-16 13:59:36.026 | INFO     | __main__:process_account:91 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 13:59:36.027 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 1/5: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:59:36.494 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 13:59:36.774 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 13:59:36.774 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 13:59:36.774 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 13:59:37.090 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 13:59:37.090 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 13:59:45.107 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_TIMED_OUT at http://httpbin.org/ip
+2026-02-16 13:59:45.107 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 13:59:45.108 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 13:59:45.108 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 13:59:45.108 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 13:59:53.131 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 1: net::ERR_TIMED_OUT at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 13:59:53.131 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 13:59:58.133 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 2/3): tomate-moos@t-online.de
+2026-02-16 14:00:06.142 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 2: net::ERR_TIMED_OUT at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 14:00:06.143 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:00:07.045 | WARNING  | __main__:<module>:414 - 
+⚠️  Program interrupted
+2026-02-16 14:10:41.442 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:10:41.443 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:10:41.443 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:10:41.443 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:10:41.443 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:10:41.443 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:10:41.443 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 1 proxy/proxies
+2026-02-16 14:10:41.443 | INFO     | __main__:main:327 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 14:10:41.443 | INFO     | __main__:detect_file_encoding:30 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 14:10:41.444 | INFO     | __main__:read_accounts_file:68 - ✅ Loaded 1 account(s)
+2026-02-16 14:10:41.444 | INFO     | __main__:main:351 - 📊 Found 1 account(s) to process
+2026-02-16 14:10:41.444 | WARNING  | __main__:main:354 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 14:10:45.620 | INFO     | __main__:main:368 - 
+======================================================================
+2026-02-16 14:10:45.620 | INFO     | __main__:main:369 - 🔄 Processing account 1/1
+2026-02-16 14:10:45.620 | INFO     | __main__:main:370 - ======================================================================
+2026-02-16 14:10:45.621 | INFO     | __main__:process_account:90 - ==================================================
+2026-02-16 14:10:45.621 | INFO     | __main__:process_account:91 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 14:10:45.621 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 1/5: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:10:46.069 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 14:10:46.356 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:10:46.356 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:10:46.356 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:10:46.728 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:10:46.728 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:10:56.737 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_EMPTY_RESPONSE at http://httpbin.org/ip
+2026-02-16 14:10:56.738 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 14:10:56.738 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 14:10:56.738 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 14:10:56.739 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 14:11:01.746 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 1: net::ERR_EMPTY_RESPONSE at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 14:11:01.746 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:11:06.747 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 2/3): tomate-moos@t-online.de
+2026-02-16 14:11:09.917 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 2: net::ERR_ABORTED; maybe frame was detached?
+2026-02-16 14:11:09.917 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:11:10.523 | WARNING  | __main__:<module>:414 - 
+⚠️  Program interrupted
+2026-02-16 14:12:43.613 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:12:43.613 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:12:43.613 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:12:43.613 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:12:43.613 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:12:43.613 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:12:43.614 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 4 proxy/proxies
+2026-02-16 14:12:43.614 | INFO     | __main__:main:327 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 14:12:43.614 | INFO     | __main__:detect_file_encoding:30 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 14:12:43.614 | INFO     | __main__:read_accounts_file:68 - ✅ Loaded 1 account(s)
+2026-02-16 14:12:43.615 | INFO     | __main__:main:351 - 📊 Found 1 account(s) to process
+2026-02-16 14:12:43.615 | WARNING  | __main__:main:354 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 14:12:47.682 | INFO     | __main__:main:368 - 
+======================================================================
+2026-02-16 14:12:47.682 | INFO     | __main__:main:369 - 🔄 Processing account 1/1
+2026-02-16 14:12:47.682 | INFO     | __main__:main:370 - ======================================================================
+2026-02-16 14:12:47.683 | INFO     | __main__:process_account:90 - ==================================================
+2026-02-16 14:12:47.683 | INFO     | __main__:process_account:91 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 14:12:47.683 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 1/5: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:12:48.101 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 14:12:48.375 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:12:48.375 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:12:48.376 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:12:48.691 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:12:48.691 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:12:58.702 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_EMPTY_RESPONSE at http://httpbin.org/ip
+2026-02-16 14:12:58.703 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 14:12:58.703 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 14:12:58.703 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 14:12:58.703 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 14:13:03.714 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 1: net::ERR_EMPTY_RESPONSE at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 14:13:03.714 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:13:08.716 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 2/3): tomate-moos@t-online.de
+2026-02-16 14:13:13.721 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 2: net::ERR_EMPTY_RESPONSE at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 14:13:13.721 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:13:18.723 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 3/3): tomate-moos@t-online.de
+2026-02-16 14:13:23.729 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 3: net::ERR_EMPTY_RESPONSE at https://www.kleinanzeigen.de/m-passwort-vergessen.html
+2026-02-16 14:15:23.734 | WARNING  | __main__:process_account:185 - ⚠️ Password reset request failed
+2026-02-16 14:15:23.821 | INFO     | browser_automation:close:620 - Browser closed
+2026-02-16 14:15:23.822 | WARNING  | proxy_manager:mark_proxy_failed:226 - ⚠️ Proxy marked as failed: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:15:23.822 | INFO     | __main__:process_account:193 - 🔄 Retrying with next proxy...
+2026-02-16 14:15:23.822 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 2/5: 45.148.124.230:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:15:24.081 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 45.148.124.230:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:15:24.081 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:15:24.081 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:15:24.410 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:15:24.410 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:15:28.762 | WARNING  | __main__:<module>:414 - 
+⚠️  Program interrupted
+2026-02-16 14:16:01.457 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:16:01.457 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:16:01.457 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:16:01.457 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:16:01.457 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:16:01.458 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:16:01.458 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 4 proxy/proxies
+2026-02-16 14:16:01.458 | INFO     | __main__:main:327 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 14:16:01.458 | INFO     | __main__:detect_file_encoding:30 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 14:16:01.458 | INFO     | __main__:read_accounts_file:68 - ✅ Loaded 1 account(s)
+2026-02-16 14:16:01.459 | INFO     | __main__:main:351 - 📊 Found 1 account(s) to process
+2026-02-16 14:16:01.459 | WARNING  | __main__:main:354 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 14:16:04.710 | INFO     | __main__:main:368 - 
+======================================================================
+2026-02-16 14:16:04.711 | INFO     | __main__:main:369 - 🔄 Processing account 1/1
+2026-02-16 14:16:04.711 | INFO     | __main__:main:370 - ======================================================================
+2026-02-16 14:16:04.711 | INFO     | __main__:process_account:90 - ==================================================
+2026-02-16 14:16:04.712 | INFO     | __main__:process_account:91 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 14:16:04.712 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 1/5: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:16:05.191 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 14:16:05.471 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:16:05.472 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:16:05.472 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:16:05.801 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:16:05.801 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:16:25.810 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): Timeout 20000ms exceeded.
+2026-02-16 14:16:25.810 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 14:16:25.810 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 14:16:25.810 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 14:16:25.810 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 14:16:53.364 | WARNING  | __main__:<module>:414 - 
+⚠️  Program interrupted
+2026-02-16 14:17:38.670 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:17:38.670 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:17:38.670 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:17:38.670 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:17:38.670 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:17:38.671 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:17:38.671 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 4 proxy/proxies
+2026-02-16 14:17:38.671 | INFO     | __main__:main:327 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 14:17:38.671 | INFO     | __main__:detect_file_encoding:30 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 14:17:38.672 | INFO     | __main__:read_accounts_file:68 - ✅ Loaded 1 account(s)
+2026-02-16 14:17:38.672 | INFO     | __main__:main:351 - 📊 Found 1 account(s) to process
+2026-02-16 14:17:38.672 | WARNING  | __main__:main:354 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 14:17:41.697 | INFO     | __main__:main:368 - 
+======================================================================
+2026-02-16 14:17:41.697 | INFO     | __main__:main:369 - 🔄 Processing account 1/1
+2026-02-16 14:17:41.697 | INFO     | __main__:main:370 - ======================================================================
+2026-02-16 14:17:41.697 | INFO     | __main__:process_account:90 - ==================================================
+2026-02-16 14:17:41.698 | INFO     | __main__:process_account:91 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 14:17:41.698 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 1/5: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:17:43.754 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 14:17:44.039 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 77.95.172.248:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:17:44.039 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:17:44.039 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:17:44.368 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:17:44.368 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:17:52.575 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_ABORTED; maybe frame was detached?
+2026-02-16 14:17:52.575 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 14:17:52.576 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 14:17:52.576 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 14:17:52.576 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 14:17:52.581 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 1: Target page, context or browser has been closed
+2026-02-16 14:17:52.581 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:17:53.570 | WARNING  | __main__:<module>:414 - 
+⚠️  Program interrupted
+2026-02-16 14:18:01.324 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:18:01.324 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:18:01.324 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:18:01.324 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:18:01.324 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:18:01.325 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:18:01.325 | ERROR    | proxy_manager:load_proxies:30 - ❌ No proxies found in proxies.txt
+2026-02-16 14:18:01.325 | ERROR    | __main__:main:322 - ❌ Failed to load proxies. Please add proxies to proxies.txt
+2026-02-16 14:18:01.325 | INFO     | __main__:main:323 - 📝 Example format:
+2026-02-16 14:18:01.325 | INFO     | __main__:main:324 -    170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:20:41.824 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:20:41.825 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:20:41.825 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:20:41.825 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:20:41.825 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:20:41.825 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:20:41.825 | ERROR    | proxy_manager:load_proxies:30 - ❌ No proxies found in proxies.txt
+2026-02-16 14:20:41.825 | ERROR    | __main__:main:322 - ❌ Failed to load proxies. Please add proxies to proxies.txt
+2026-02-16 14:20:41.825 | INFO     | __main__:main:323 - 📝 Example format:
+2026-02-16 14:20:41.825 | INFO     | __main__:main:324 -    170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:20:57.380 | INFO     | __main__:main:309 - ======================================================================
+2026-02-16 14:20:57.380 | INFO     | __main__:main:310 - 🚀 Kleinanzeigen Account Recovery Tool v2.3
+2026-02-16 14:20:57.380 | INFO     | __main__:main:311 - ======================================================================
+2026-02-16 14:20:57.380 | WARNING  | __main__:main:312 - ⚠️  USE ONLY WITH YOUR OWN ACCOUNTS!
+2026-02-16 14:20:57.381 | INFO     | __main__:main:313 - ======================================================================
+2026-02-16 14:20:57.381 | INFO     | __main__:main:318 - 🌐 Proxy mode: ENABLED
+2026-02-16 14:20:57.381 | INFO     | proxy_manager:load_proxies:40 - ✅ Loaded 1 proxy/proxies
+2026-02-16 14:20:57.381 | INFO     | __main__:main:327 - ✅ Proxy check before use: DISABLED (recommended)
+2026-02-16 14:20:57.381 | INFO     | __main__:detect_file_encoding:30 - 📝 Detected encoding: UTF-16 (confidence: 100.00%)
+2026-02-16 14:20:57.382 | INFO     | __main__:read_accounts_file:68 - ✅ Loaded 1 account(s)
+2026-02-16 14:20:57.382 | INFO     | __main__:main:351 - 📊 Found 1 account(s) to process
+2026-02-16 14:20:57.382 | WARNING  | __main__:main:354 - 
+⚠️  IMPORTANT: This will reset passwords for all accounts!
+2026-02-16 14:21:03.389 | INFO     | __main__:main:368 - 
+======================================================================
+2026-02-16 14:21:03.389 | INFO     | __main__:main:369 - 🔄 Processing account 1/1
+2026-02-16 14:21:03.389 | INFO     | __main__:main:370 - ======================================================================
+2026-02-16 14:21:03.390 | INFO     | __main__:process_account:90 - ==================================================
+2026-02-16 14:21:03.390 | INFO     | __main__:process_account:91 - 🚀 Processing: tomate-moos@t-online.de
+2026-02-16 14:21:03.390 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 1/5: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:03.845 | INFO     | email_handler:connect:18 - ✅ Connected to IMAP: tomate-moos@t-online.de
+2026-02-16 14:21:04.128 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:04.128 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:21:04.128 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:21:04.441 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:21:04.442 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:21:15.964 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_ABORTED; maybe frame was detached?
+2026-02-16 14:21:15.964 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 14:21:15.965 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 14:21:15.965 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 14:21:15.965 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 14:21:15.969 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 1: Target page, context or browser has been closed
+2026-02-16 14:21:15.969 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:21:20.970 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 2/3): tomate-moos@t-online.de
+2026-02-16 14:21:20.972 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 2: Target page, context or browser has been closed
+2026-02-16 14:21:20.972 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:21:25.973 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 3/3): tomate-moos@t-online.de
+2026-02-16 14:21:25.974 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 3: Target page, context or browser has been closed
+2026-02-16 14:21:25.976 | WARNING  | __main__:process_account:185 - ⚠️ Password reset request failed
+2026-02-16 14:21:26.058 | INFO     | browser_automation:close:620 - Browser closed
+2026-02-16 14:21:26.059 | WARNING  | proxy_manager:mark_proxy_failed:226 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:26.059 | INFO     | __main__:process_account:193 - 🔄 Retrying with next proxy...
+2026-02-16 14:21:26.059 | WARNING  | proxy_manager:get_next_proxy:184 - ⚠️ All proxies marked as failed, resetting...
+2026-02-16 14:21:26.059 | INFO     | proxy_manager:reset_failed_proxies:237 - 🔄 Failed proxies list reset
+2026-02-16 14:21:26.059 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 2/5: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:26.317 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:26.317 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:21:26.317 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:21:26.627 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:21:26.628 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:21:31.406 | WARNING  | browser_automation:_check_proxy_ip:171 - ⚠️ Could not verify proxy IP (this is OK): net::ERR_ABORTED; maybe frame was detached?
+2026-02-16 14:21:31.407 | SUCCESS  | browser_automation:start:143 - ✅ Browser started successfully
+2026-02-16 14:21:31.407 | SUCCESS  | __main__:process_account:180 - ✅ Browser started successfully!
+2026-02-16 14:21:31.407 | INFO     | __main__:process_account:183 - 📧 Requesting password reset...
+2026-02-16 14:21:31.407 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 1/3): tomate-moos@t-online.de
+2026-02-16 14:21:31.411 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 1: Target page, context or browser has been closed
+2026-02-16 14:21:31.412 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:21:36.412 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 2/3): tomate-moos@t-online.de
+2026-02-16 14:21:36.413 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 2: Target page, context or browser has been closed
+2026-02-16 14:21:36.414 | INFO     | browser_automation:request_password_reset:323 - 🔄 Retrying...
+2026-02-16 14:21:41.415 | INFO     | browser_automation:request_password_reset:247 - 🔄 Requesting password reset (attempt 3/3): tomate-moos@t-online.de
+2026-02-16 14:21:41.416 | WARNING  | browser_automation:request_password_reset:321 - ⚠️ Playwright error on attempt 3: Target page, context or browser has been closed
+2026-02-16 14:21:41.418 | WARNING  | __main__:process_account:185 - ⚠️ Password reset request failed
+2026-02-16 14:21:41.492 | INFO     | browser_automation:close:620 - Browser closed
+2026-02-16 14:21:41.492 | WARNING  | proxy_manager:mark_proxy_failed:226 - ⚠️ Proxy marked as failed: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:41.492 | INFO     | __main__:process_account:193 - 🔄 Retrying with next proxy...
+2026-02-16 14:21:41.493 | WARNING  | proxy_manager:get_next_proxy:184 - ⚠️ All proxies marked as failed, resetting...
+2026-02-16 14:21:41.493 | INFO     | proxy_manager:reset_failed_proxies:237 - 🔄 Failed proxies list reset
+2026-02-16 14:21:41.493 | INFO     | __main__:process_account:116 - 🌐 Proxy attempt 3/5: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:41.754 | INFO     | browser_automation:start:58 - 🌐 Using proxy: 170.168.240.14:8080:DETLKQXI6:ohikpcea
+2026-02-16 14:21:41.754 | INFO     | browser_automation:start:59 - 🔌 Protocol: http
+2026-02-16 14:21:41.754 | INFO     | browser_automation:start:64 - ⏳ Launching browser (this may take up to 2 minutes with slow proxy)...
+2026-02-16 14:21:42.056 | INFO     | browser_automation:load_consent_cookies:234 - ✅ Cookies loaded
+2026-02-16 14:21:42.056 | INFO     | browser_automation:_check_proxy_ip:154 - 🔍 Checking proxy IP...
+2026-02-16 14:21:51.357 | WARNING  | __main__:<module>:414 - 
+⚠️  Program interrupted

@@ -1,0 +1,272 @@
+[
+  {
+    "name": "CSRF-TOKEN",
+    "value": "b94160d1-c9fa-4e7b-987b-f355aec07900",
+    "domain": ".www.kleinanzeigen.de",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "up",
+    "value": "%7B%22llstv%22%3A%22liberty-experiment-style%3DA%7CSPEX-1529_adnami-script%3DB%7CDESKTOP-promo-switch%3DA%7CBLN-28130_re_top_ad%3DA%7Cka-follower-network%3DB%7CEBAYKAD-3536_floor_ai%3DC%7C28379_virtual_staging_web%3DB%7CKLUE-901-SRP-Extraction%3DA%7CPRPL-252_ces_postad%3DB%7CPRO-use-new-perf-data-src%3DB%7CBIPHONE-9700_buy_now%3DB%7CKLUE-1027-Autocomplete%3DB%7CSPEX-1697_catto-t-group%3DC%7CORNG-381-pro-seller-badge%3DB%7CFLPRO-898_kundenansprache%3DB%22%2C%22lln%22%3A%2273d1dea7-8714-44c1-bfed-89b2b44b5d04%22%7D",
+    "domain": "www.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802340636.420991,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_sz",
+    "value": "D6EA5B992E442AAF6A1D0E35F2093B7B~YAAQj95FaACE/WScAQAAkDfuZR5tsPLf0MtN/O5Z8IIG4uk9diqQHsJxJtwTrLVm9BWG7XFqGV7GvvJmLpiLV8ypj+e/enPnLMpksdSDbQQE92PraH2hjHRkfqpn/DXWQdxQCYSFMTCEDMkyZFCH07tDoUxA9KbMIuJQj9xQpueJFNqziMEU+bjVUKII9JbC5cuU9YQQHUnk5PI3SnaElMfVBxLXfXbNuSvG4z1wIOHp1qf6vmdfj21JZwKJP+9poTa6V6ueNIjQx63TchmBw0wZmS6qFg0v8X8NbO85eubNVDwHbAJNbCqQinidN8YQlrOCNiOFv6JHUDUqD4fATMn7F4l37rrjt/AFZE6O5bwA/8PcJDQuMUo0Y637yVMZv/J0PTCjgTUAkqhHaL922xvF3jof~3162435~3687734",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771251036.421069,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "thx_guid",
+    "value": "3c496d268d00f1be5d5935edfa7e320d",
+    "domain": "dfme.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1805796637.552226,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "tmx_guid",
+    "value": "AAzVgcxV1xbIIjN_GpE0t1PZ8_PUE-UNOxsSClNNEf_KkStHlsIFaEO_4Kyuukm0WbXAsEr2m-jF84o_ZqqUMk4rM-KyJw",
+    "domain": "dfme.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1805796637.552277,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ak_bmsc",
+    "value": "B032312D7FD3F56186E7658FC5B69F3D~000000000000000000000000000000~YAAQj95FaB2E/WScAQAAfDzuZR7f3s3mKdERX+LdJtMmkFUN1C0ZrDHLaZTvIMDIDYOQsA+cLpIQu7UpDNxVHj4eE8KHTH3PNjSms+WhJWa/ThkXEnRI4G3bmd5H4jzYcNRhpJAhkZx/+cID53bfCRARIgq78xnCnD/ZuKA4tD8cf6aphg+52wPAB1BpmE1gvQBgFrIpp013gXRbA9v/qHmttDdnScMlAylK8e07Onoj2Pa8UpgbXxYsdJUhBMJc3C6XbWSHqkRXQk+hAozhg1ydFOtWSmEAfhoXtiSfQiCzrpLkCd3XM7WghDImNiPdc58Lm2z4f5IfvYR9+Ba+ItOVl+twnBbZAFTEKjhxVRrCoqwRiyS5YoEvLjmzKxRnOOLA7y+FRXN2SdgUqBItx4wY9rpAeHo+vIEihUE/W9uXPj4uOTrceqcyq6P6X+RSNpjBjmzdPnjdcxChYuzFp8bGAnlHth5iE6izUCuo0pSxHVQv4O2IhZdi3af9D4XBTjHrLVbv9wlC",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771243836.680604,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ekConsentBucketTcf2",
+    "value": "full2-exp",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802772639,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ekConsentTcf2",
+    "value": "{%22customVersion%22:6%2C%22encodedConsentString%22:%22CQft6wAQft6wAE1ACADECQFgAP_gAELAAAYgLepR9C7dbWFF8bZ3aPtkOYwX19BjIsQhBgSBAyAFyBOQ4JQA02E6NASAJiACEAAAoxTBAAFEHABEAQCAAAAEAADsIAwEgAAIIABEgBEQQAJYAAgKCIggEAAIgAIEEgAAmBiAKdLmWUiAkIACCgCQACABAICAAAMABAAIAAIAAAAAwgAAgAJgoAIAAAEAARAIAAAAAAAAAAAAIAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgXnACATIAvMA4VABgACC3oiADAAEFvQ0AGAAILehQAQCZAF5hIAcAAQJjgTKBeUC9AW9LQAYAAgt6VABAJkAXmUgBwABAmOBMoF5QL0Bb0mACATIAvMlADgACBMcCZQLygXoC3pCADAAEFvR4AIBMgC8x0AOAAIExwJlAvKBegLejIAMAAQW9.f_wAAAAAA60A%22%2C%22googleConsentGiven%22:true%2C%22consentInterpretation%22:{%22googleAdvertisingFeaturesAllowed%22:true%2C%22googleAnalyticsAllowed%22:true%2C%22theAdexAllowed%22:true%2C%22criteoAllowed%22:true%2C%22facebookAllowed%22:true%2C%22amazonAdvertisingAllowed%22:true%2C%22rtbHouseAllowed%22:true%2C%22linkedInAllowed%22:true%2C%22theTradeDeskAllowed%22:true%2C%22theTradeDeskEUIDAllowed%22:true%2C%22microsoftAdvertisingAllowed%22:true%2C%22renaultAllowed%22:false%2C%22liveRampAllowed%22:true%2C%22taboolaAllowed%22:true%2C%22teadsAllowed%22:true%2C%22oguryAllowed%22:true%2C%22googleVendorsAllowed%22:true%2C%22zeotapAllowed%22:true%2C%22brazeAllowed%22:true%2C%22adnamiAllowed%22:true%2C%22brandMetricsAllowed%22:true%2C%22confiantAllowed%22:true%2C%22kameleoonAllowed%22:true%2C%22dealfrontAllowed%22:true%2C%22microsoftClarityAllowed%22:true}}",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802772639,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.297197532.1771236640",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1779012639,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.234575188.1771236637",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1805796639.847159,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUknIrYC4az4xtZLMOfgx6rlmPjRz-xH2v2lw5Fycj_yszln-sdZ3PQEgfjX",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1805796639.965335,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__rtbh.uid",
+    "value": "%7B%22eventType%22%3A%22uid%22%2C%22id%22%3A%22unknown%22%7D",
+    "domain": "www.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802776239,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__rtbh.lid",
+    "value": "%7B%22eventType%22%3A%22lid%22%2C%22id%22%3A%22uuoUw6xMQnS3cLwl8M51%22%7D",
+    "domain": "www.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802776239,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "FPID",
+    "value": "FPID2.2.tM8L%2BoVItrQ9iWD%2FEwvKoR5LxsbTWytOTHmOwuaJ0nY%3D.1771236637",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1805796640.18873,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "FPLC",
+    "value": "956nhi5v36HiHujQLpwM5nr73oYs6nvYRqZEBMWryGJDPoJSCVZ2cWoDtiZqsPkSFE%2Brs5srypI2gdX48TUVBh%2BkQGUy8C7oG2a%2BlwZneZNokdNfOlFCEVJc%2BcuB8g%3D%3D",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771308639.98654,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_mi",
+    "value": "153DEF4D70D4E7C092EB5672D350852C~YAAQj95FaGmE/WScAQAAjkXuZR5/hJwg2eOjtRZz4qZQOeZmuU537TtazCKUEzJ5JNLV8FxVEl7dkDXj5BGm4chQ6LV3EkpD+G6ThOEAUHA8Pq+FzSA/MI3CNIIQNj4vRCbqyeShA2l4uemOqNuEBMI4XMXLr4aope0BWm3/deMBnlUIAfMCznkwy7U7b1Eads4K22y9WTvRHhlsDek62HdTmqfgJdsBv2tEhz7YOPyTz7Qsbt16+5GmPr2z5xjGANXmrCOGB9iYJFdreS0f9C3ETJ6+iNKJg4fhnq0P20qER8DcY21TBnm39NyMjoVLcLYRHtyUSJigTnkZl6Nx3sSN3M6L6eD9gxMMFsSbsUL1SIgGoTTBZZPBFSq9gxzDc0xPcw==~1",
+    "domain": ".sgtm-legacy.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771243836.00282,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TDID",
+    "value": "2fb87695-7c6a-4b89-9cc4-2ad48cc65568",
+    "domain": ".adsrvr.org",
+    "path": "/",
+    "expires": 1802772640.032642,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_hjSessionUser_3779685",
+    "value": "eyJpZCI6ImE2ZGNiNzlkLTkxNjktNWY5NS1iYzA4LTViOTcxMDU0ZGM4NSIsImNyZWF0ZWQiOjE3NzEyMzY2NDAwNTIsImV4aXN0aW5nIjp0cnVlfQ==",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802772640,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_hjSession_3779685",
+    "value": "eyJpZCI6IjM3NmE3NzkwLTM4M2ItNGM0Ni1hYmI0LWY3NGE3YzYyZGM1ZSIsImMiOjE3NzEyMzY2NDAwNTMsInMiOjEsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771238440,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ttd_TDID",
+    "value": "2fb87695-7c6a-4b89-9cc4-2ad48cc65568",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771841440,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "_ga_6V6MWRHVN8",
+    "value": "GS2.1.s1771236637$o1$g0$t1771236640$j59$l0$h641564122",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1805796640.088637,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uid",
+    "value": "a12ca961-8d2d-42ac-891a-44ca2e9875a5",
+    "domain": ".criteo.com",
+    "path": "/",
+    "expires": 1804932640.258442,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "g",
+    "value": "TUrwe80MbIaP8UXCjKVI_1771236640434",
+    "domain": ".creativecdn.com",
+    "path": "/",
+    "expires": 1802772640.302635,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "c",
+    "value": "TUrwe80MbIaP8UXCjKVI_tHYYt3p8vtIXMT9NzRdK_1771236640434",
+    "domain": ".creativecdn.com",
+    "path": "/",
+    "expires": 1802772640.302677,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ts",
+    "value": "1771236640",
+    "domain": ".creativecdn.com",
+    "path": "/",
+    "expires": 1802772640.302697,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ak_bmsc",
+    "value": "B032312D7FD3F56186E7658FC5B69F3D~000000000000000000000000000000~YAAQj95FaHuE/WScAQAAnEjuZR7edYRvKhpO/tm0OOiorB26WodpjKg3rKpe3KeRLS/hiYbvGH5Dt/PeSyrF4Ar3D2mqtOyJXm4AquqpflWPyxTweBzl4P0I3BPDQ5VgJdbJmyDUhRKxlSDZl+R0jqTRCw7rMtB95QQjQVdmTcIlT4v+hJRBY/tnhwQ7orJgLBuKMFiAtYs6+coNAzX8SyZgO5+bPAOMJ+bcU0qeBYT5yfbJvb4qIBygaONrq/0QjMDzTlQBik+poFo7Toaz/Xq+YjvIo/P0dTXDEb3s9jQBT7mo0R/S/5YVHrvR+GR8ZNI9OSi3xOyzOpcZss6Oscksl4rioB/mMscvpHRbYqXf8EhrMGvj5mdWPzIf8hC2P7efjf8ZRYfosTqoC5ithil5TFKQHV5HmLktj+ju+7VKM165Pe8iliwJA+3Ce+tzNzNVA51i4UUN1/hsqFwbTUjkfL1+1yG/cyrGF5dJBx/6KxuI0M2zBs8ieOHrveZ7rpS0hDeDV0IQTPrmjsmSgxxSs1cBqnjRCNaUCuj19ZKKm3+xDCs0eFKSZ5pFUgj9bIZGxSdEeMFJXZ7F3a/9",
+    "domain": ".sgtm-legacy.kleinanzeigen.de",
+    "path": "/",
+    "expires": 1771243836.785895,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_abck",
+    "value": "4831C384A3364DF15E6F52B94AC2CF63~-1~YAAQj95FaIqE/WScAQAArEruZQ/i7HWlgHhTYnKVdEw+/fR7tL0l+as1Fg2P6EXMgQsiMP+uZ6nOgEDxE27j7zZU638EnzK1G4v4OJMGvRT3ZFYoqQbexuXACBBhM1FD/PChxCUzknI2DihMMnsK2ElBACbnpwqKDV4fNSBlsQt1ZH00zsFTsT98u15aoizdSaXmKGWzGGKlt+pVcC+GcYzDucICehsBznjKvrEtNQNOg3nKeLI0aS7WRr4yeb8MJ5Z5ySHDtTcKu1wyQIep/qCgKzWDKXOr++W1VFmaI7Uis+O8hfjyUVcybA9uBKkktwxNK5C8ik7Hbq0NZhgHlMbQRt8dEbPOscH8h+uB8OacFFEKh3AZ0OID9b4/f4V4B2yaPbAbHZ76nOHiQkLnKc5kZRGLOGTO1q/cjjSyoFhqCc9kwTYwf6jLg4EtSNemXKpCwFv6+zNKgOQ3gmLVApLpEuS0+l/hbVmWTKVLFu265yx+9WIZqftOdn6eUM6F5yIJl/gUFV0U0oa2zJiPJUHH4Wv0+Re/L8sV3FfkFTvfCj0VJn+cl4Gr/9wjcHHDao8JfaE1Vb73mT3BKE5Vd0BbQrJElvfV//IM2rqiExLg0jQqkONt2BFmBT+zEscZdbg9pOCHExYbFNcTqOtM8rz0Yqs+bMSM~-1~-1~-1~AAQAAAAF%2f%2f%2f%2f%2f3P1X8nx0lYsC+mDzQdCGjyrvuZbPHqPfBajedZTGPKzCOh5Csf0TuwuVaovflLsJXlvvKR4WkNm8qug1m3uXuDadt4qqB2VdD2J~-1",
+    "domain": ".kleinanzeigen.de",
+    "path": "/",
+    "expires": 1802772641.312463,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

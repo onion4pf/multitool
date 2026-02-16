@@ -1,0 +1,6 @@
+d.gavrilovic@t-online.de:::BROWSER_START_FAILED
+d.gavrilovic@t-online.de:::PASSWORD_RESET_REQUEST_FAILED
+your-email@t-online.de:::IMAP_CONNECTION_FAILED
+tomate-moos@t-online.de:::NO_PROXY_AVAILABLE
+tomate-moos@t-online.de:::NO_PROXY_AVAILABLE
+tomate-moos@t-online.de:::BROWSER_START_FAILED
